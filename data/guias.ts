@@ -78,8 +78,8 @@ export const OFERTA_GUIAS_DATA: OfertaGuias = {
   preco: null, // ex.: 47.9
   preco_original: null, // ex.: 79.8
   formato: 'E-book digital',
-  checkout_url: 'https://pay.kiwify.com.br/xxvGjkl?coupon=LANCAMENTO',
+  checkout_url: 'https://pay.kiwify.com.br/xxvGjkl',
   plataforma: 'Kiwify',
-  cupom: 'LANCAMENTO',
+  cupom: null,
   ativo: true
 }
